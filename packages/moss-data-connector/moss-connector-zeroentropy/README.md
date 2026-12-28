@@ -5,7 +5,7 @@ ZeroEntropy source connector for Moss. Uses the [ZeroEntropy Python SDK](https:/
 ## Install
 
 ```bash
-pip install "git+https://github.com/usemoss/moss#subdirectory=packages/moss-data-connector/moss-connector-zeroentropy"
+pip install moss-connector-zeroentropy
 ```
 
 This installs `zeroentropy` automatically.
