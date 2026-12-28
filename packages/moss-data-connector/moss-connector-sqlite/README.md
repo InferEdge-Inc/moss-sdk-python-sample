@@ -5,7 +5,7 @@ SQLite source connector for Moss. Self-contained - no separate core package to i
 ## Install
 
 ```bash
-pip install moss-connector-sqlite
+pip install "git+https://github.com/usemoss/moss#subdirectory=packages/moss-data-connector/moss-connector-sqlite"
 ```
 
 No driver needed, uses Python's stdlib `sqlite3`.
