@@ -23,7 +23,7 @@ Two components are included:
 ### Option B: Install as a package
 
 ```bash
-pip install langflow-moss
+pip install "git+https://github.com/usemoss/moss#subdirectory=examples/cookbook/langflow"
 ```
 
 Or install from source:

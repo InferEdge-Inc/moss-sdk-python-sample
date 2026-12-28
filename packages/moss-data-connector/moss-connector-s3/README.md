@@ -7,7 +7,7 @@ that incrementally syncs the index whenever the bucket contents change.
 ## Install
 
 ```bash
-pip install moss-connector-s3
+pip install "git+https://github.com/usemoss/moss#subdirectory=packages/moss-data-connector/moss-connector-s3"
 ```
 
 Pulls `boto3` as a dependency. AWS credentials must be configured separately
