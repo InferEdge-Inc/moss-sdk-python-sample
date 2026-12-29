@@ -152,7 +152,7 @@ asks for an experimental landing spot.
 | `elevenlabs-moss/` | `elevenlabs-moss` | `MossElevenLabsTool` — drop-in knowledge-base tool for ElevenLabs agents |
 | `moss-connector-mongodb/` | `moss-connector-mongodb` | Sync MongoDB collections → Moss index |
 | `moss-connector-mysql/` | `moss-connector-mysql` | Sync MySQL / MariaDB tables → Moss index |
-| `moss-connector-sqlite/` | `moss-connector-sqlite` | Sync SQLite tables → Moss index |
+| `moss-connector-sqlite/` | `moss-sqlite-connector` | Sync SQLite tables → Moss index |
 | `moss-connector-supabase/` | `moss-connector-supabase` | Sync Supabase tables → Moss index via PostgREST |
 | `moss-md-indexer/` | `moss-md-indexer` | Parse Markdown docs, chunk, upload to Moss (used by VitePress plugin) |
 | `pipecat-moss/` | `pipecat-moss` | `MossPipecatTool` — retrieval tool for Pipecat pipeline services |

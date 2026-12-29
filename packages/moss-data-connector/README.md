@@ -40,7 +40,7 @@ Use `auto_id=True` when your mapper does not have a stable primary key and you w
 
 | Package                                                    | Source        | Extra driver |
 | ---------------------------------------------------------- | ------------- | ------------ |
-| [`moss-connector-sqlite`](moss-connector-sqlite)           | SQLite        | —            |
+| [`moss-sqlite-connector`](moss-connector-sqlite)           | SQLite        | —            |
 | [`moss-connector-mongodb`](moss-connector-mongodb)         | MongoDB       | `pymongo`    |
 | [`moss-connector-mysql`](moss-connector-mysql)             | MySQL         | `pymysql`    |
 | [`moss-connector-supabase`](moss-connector-supabase)       | Supabase      | `supabase`   |

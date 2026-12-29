@@ -1,5 +1,5 @@
 [project]
-name = "moss-connector-sqlite"
+name = "moss-sqlite-connector"
 version = "0.0.1"
 description = "SQLite source connector for moss-connectors."
 readme = "README.md"
