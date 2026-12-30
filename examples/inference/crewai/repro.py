@@ -15,7 +15,7 @@ Each turn prints the x-moss-* response headers, so the search can be checked
 against the request log in the Moss portal.
 
     export MOSS_PROJECT_ID=... MOSS_PROJECT_KEY=...
-    python3 repro.py
+    uv run repro.py
 """
 import json
 import os
@@ -49,21 +49,24 @@ def post(messages, label):
 
 
 if __name__ == "__main__":
-    if not os.environ.get("MOSS_PROJECT_ID"):
+    if not os.environ.get("MOSS_PROJECT_ID") or not os.environ.get("MOSS_PROJECT_KEY"):
         sys.exit("Set MOSS_PROJECT_ID and MOSS_PROJECT_KEY")
 
     question = "Where is my order A-1042, and how long does delivery to Canada take?"
     first = post([{"role": "user", "content": question}], "turn 1: the user's question")
-    call = (first.get("tool_calls") or [None])[0]
-    if not call:
+    calls = first.get("tool_calls") or []
+    if not calls:
         sys.exit("no tool call, nothing to reproduce")
 
     conversation = [
         {"role": "user", "content": question},
-        {"role": "assistant", "content": first.get("content") or "", "tool_calls": first["tool_calls"]},
-        {"role": "tool", "tool_call_id": call["id"], "name": "order_status",
-         "content": "Order A-1042: packed, leaving the warehouse today."},
+        {"role": "assistant", "content": first.get("content") or "", "tool_calls": calls},
     ]
+    # One result per call, so the request stays valid if the model asks for
+    # several. This question only ever asks about A-1042.
+    conversation += [{"role": "tool", "tool_call_id": call["id"],
+                      "content": "Order A-1042: packed, leaving the warehouse today."}
+                     for call in calls]
     post(conversation, "turn 2: the function result, no new user message")
     post(conversation + [{"role": "user", "content": "How long does delivery to Canada take?"}],
          "turn 3: the same, plus one new user question")

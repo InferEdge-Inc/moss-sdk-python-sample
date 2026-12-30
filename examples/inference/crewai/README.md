@@ -35,7 +35,8 @@ LLM(
 
 `custom_openai=True` is what makes CrewAI send the request to `base_url` instead of OpenAI.
 `X-Moss-Indexes` is the search Moss runs before the model answers; leave it out and Moss searches the
-project's default indexes, if any. `X-Moss-Cache: off` keeps a repeated question a real model call,
+project's default indexes instead, when the project has them and retrieval is on in Configure ->
+Context. Name the index in the header and the request does not depend on portal settings. `X-Moss-Cache: off` keeps a repeated question a real model call,
 which is what you want while testing. The tool is an ordinary CrewAI `@tool`: the crew loop, the tool
 call and the follow-up turn are all CrewAI's.
 
