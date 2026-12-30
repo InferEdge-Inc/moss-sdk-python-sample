@@ -26,6 +26,7 @@ Runnable examples for [Moss Inference](https://docs.moss.dev/docs/inference/over
 | [openai-migration](openai-migration/) | The diff that moves an OpenAI SDK app to Moss Inference, and what is not supported | Python (Node diff in README) | |
 | [vercel-ai-sdk](vercel-ai-sdk/) | `streamText` with retrieval and a function tool | Node | Demo index |
 | [langchain](langchain/) | `ChatOpenAI` with retrieval and a function tool | Python | Demo index |
+| [crewai](crewai/) | A `Crew` on Moss Inference, with retrieval and a function tool | Python | Demo index |
 | [openai-agents](openai-agents/) | An OpenAI Agents SDK agent with retrieval and a function tool | Python | Demo index |
 | [livekit](livekit/) | A LiveKit voice agent with Moss Inference as the LLM | Python | Demo index; Deepgram and Cartesia keys for audio |
 | [pipecat](pipecat/) | A Pipecat pipeline with Moss Inference as the LLM | Python | Demo index; Deepgram and Cartesia keys for audio |
