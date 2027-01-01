@@ -17,7 +17,7 @@ export default function Footer() {
 							</div>
 							<p className='text-base text-gray-400 leading-relaxed'>Real-time semantic search for Conversational AI.</p>
 							<div className='space-y-1 text-sm text-gray-500 pt-4'>
-								<p>&copy; 2026 InferEdge Inc.</p>
+								<p suppressHydrationWarning>&copy; {new Date().getFullYear()} InferEdge Inc.</p>
 								<p>All rights reserved.</p>
 								<p className='pt-1'>San Francisco, CA</p>
 							</div>
